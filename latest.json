@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261129_0700",
-      "title": "오늘의 AI 브리핑 · 11/29 오전 7시",
-      "image": "briefings/2026-11-29/0700_ko.jpg",
-      "desc": "1. 파산한 캐릭터AI, 대화 기록 경매 추진\n2. AI 코드 리뷰어가 해커 PR 통과시켜\n3. 딥시크 V4 Pro 외부 안전평가 공개\n4. 아마존·구글 칩, 추론서 엔비디아 앞서(프리뷰)\n5. OpenCode, iOS 앱 출시",
-      "video_url": "https://x.com/window98se/status/2126790184935272711"
-    },
-    {
       "id": "20261129_1200",
       "title": "오늘의 AI 브리핑 · 11/29 오후 12시",
       "image": "briefings/2026-11-29/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-02/1200_ko.jpg",
       "desc": "① Groktimus, 화면만 보고 디아블로 4 조작\n② 미 CISA, AI 공격 에이전트 실제 침입 확인\n③ 구글 안티그래비티 약관 수정\n④ 챗GPT·코덱스 사용 한도 하나로\n⑤ 서치 콘솔, AI 검색 클릭·클릭률 공개",
       "video_url": "https://x.com/window98se/status/2127953029710467488"
+    },
+    {
+      "id": "20261202_1700",
+      "title": "오늘의 AI 브리핑 · 12/2 오후 5시",
+      "image": "briefings/2026-12-02/1700_ko.jpg",
+      "desc": "① 타싯, 입 모양만으로 AI에 입력하는 헤드폰\n② [미확인] 오픈AI 할라피뇨 칩 300MW, SB에너지 데이터센터 임차 협의\n③ 시뮬레이터를 직접 짓는 로봇 개발 에이전트 클레오\n④ Ai2, 4B 오픈 딥리서치 에이전트 DR 툴루 2",
+      "video_url": "https://x.com/window98se/status/2128027554577862916"
     }
   ]
 }
