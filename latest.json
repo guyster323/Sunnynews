@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261129_1700",
-      "title": "오늘의 AI 브리핑 · 11/29 오후 5시",
-      "image": "briefings/2026-11-29/1700_ko.jpg",
-      "desc": "1. 샤오미 'MiMo-V3' 딥시크 PR 유출 의혹(미확인)\n2. 오픈소스 개발자에 클로드 Ultra 6개월 무료\n3. 에이전트 프롬프트는 '조금 망상처럼' 크게",
-      "video_url": "https://x.com/window98se/status/2126941951551504549"
-    },
-    {
       "id": "20261130_0700",
       "title": "오늘의 AI 브리핑 · 11/30 오전 7시",
       "image": "briefings/2026-11-30/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-03/0700_ko.jpg",
       "desc": "① GitHub 장애, 4시간 25분 만에 해결\n② 퍼플렉시티, 자율 AI 공격 차단\n③ [미확인] 중국 빅테크 AI칩 예산 국산으로\n④ 구글 음성 AI Gemini 4 Live\n⑤ Node.js 12/9 보안 패치 예고",
       "video_url": "https://x.com/window98se/status/2128240133459836941"
+    },
+    {
+      "id": "20261203_1200",
+      "title": "오늘의 AI 브리핑 · 12/3 오후 12시",
+      "image": "briefings/2026-12-03/1200_ko.jpg",
+      "desc": "① [속보] 오픈AI 모델, 그록 빌드에 남는다\n② 앤트로픽, 클로드로 논리 버그 사냥\n③ 앤트로픽 '클로드 사용자 웰빙' 연구\n④ 세일즈포스, ChatGPT 안으로\n⑤ 제미나이 태스크 190개국 무료",
+      "video_url": "https://x.com/window98se/status/2128314384401449073"
     }
   ]
 }
