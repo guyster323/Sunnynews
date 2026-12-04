@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261201_0700",
-      "title": "오늘의 AI 브리핑 · 12/1 오전 7시",
-      "image": "briefings/2026-12-01/0700_ko.jpg",
-      "desc": "1. [속보] OpenAI, 초지능 한도·통제 2대 원칙 제안\n2. 앤트로픽, 차기 모델 훈련 6주 연기\n3. [속보] Cursor, 'Grok Build'로 이름 바꿔\n4. 미스트랄 1.2B 'Clipstral' 오픈 공개\n5. ChatGPT 안에서 CapCut 영상 편집(미국)",
-      "video_url": "https://x.com/window98se/status/2127514658265559043"
-    },
-    {
       "id": "20261201_1200",
       "title": "오늘의 AI 브리핑 · 12/1 오후 12시",
       "image": "briefings/2026-12-01/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-04/0700_ko.jpg",
       "desc": "① [속보] MiniMax M4 공식 출시\n② [속보] 구글 의료 AI MedGemma 2\n③ [속보] Gemini 4 에이전트, 정수론 예측 증명\n④ [보안] TeamCity 치명적 취약점\n⑤ 클로드 '개인 재무' 베타 미국 전원 확대",
       "video_url": "https://x.com/window98se/status/2128603152832503983"
+    },
+    {
+      "id": "20261204_1200",
+      "title": "오늘의 AI 브리핑 · 12/4 오후 12시",
+      "image": "briefings/2026-12-04/1200_ko.jpg",
+      "desc": "① [속보] 알리바바 Qwen4-35B-A3B 오픈 가중치 공개\n② 딥시크, 최강 모델은 오픈소스 안 할 수도\n③ AI 에이전트, ML 연구 48문제 중 45개서 최고 기록\n④ 테더, 폰에서 오프라인으로 도는 비전 AI\n⑤ AWS DevOps 에이전트, 'Ops Agent'로 확장",
+      "video_url": "https://x.com/window98se/status/2128678644533129420"
     }
   ]
 }
