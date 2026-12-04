@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261201_1700",
-      "title": "오늘의 AI 브리핑 · 12/1 오후 5시",
-      "image": "briefings/2026-12-01/1700_ko.jpg",
-      "desc": "1. 캐나다 정부망, AI 쓴 해커 침입(공격 주체 미확인)\n2. 파이썬·PyPI, AI 시대 2027 보안 로드맵\n3. 애플 Siri AI, 언론사 기사로 답한다\n4. AWS, 에이전트와 함께 쓰는 오피스 앱 Quick\n5. 바이두, 이미지를 SVG로 다시 그리는 오픈 모델",
-      "video_url": "https://x.com/window98se/status/2127665039373132041"
-    },
-    {
       "id": "20261202_0700",
       "title": "오늘의 AI 브리핑 · 12/2 오전 7시",
       "image": "briefings/2026-12-02/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-04/1700_ko.jpg",
       "desc": "① [속보] 오픈AI 매출 두 달째 제자리(미확인)\n② [속보] INC, 엔비디아 650GB 탈취 주장(미확인)\n③ MS 365 코파일럿 제로클릭 공격 3종\n④ 테라울프, 앤트로픽 DC용 50억 달러 채권 추진(미확인)\n⑤ 앤트로픽, Claude 에이전트용 Terraform 공개",
       "video_url": "https://x.com/window98se/status/2128754391016788076"
+    },
+    {
+      "id": "20261205_0700",
+      "title": "오늘의 AI 브리핑 · 12/5 오전 7시",
+      "image": "briefings/2026-12-05/0700_ko.jpg",
+      "desc": "① [속보] 앤트로픽도 사전학습 손실 곡선 공개\n② 코파일럿 퓨전, 코딩 에이전트 평가 1위\n③ BFL 이미지 모델 FLUX 3.1 공개\n④ [보안] 알리바바 클라우드 CLI, AI 에이전트에 몰래 지시\n⑤ 요리책 Joy of Cooking, 앤트로픽 합의금 1,101달러",
+      "video_url": "https://x.com/window98se/status/2128963688359178420"
     }
   ]
 }
