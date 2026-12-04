@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261201_1200",
-      "title": "오늘의 AI 브리핑 · 12/1 오후 12시",
-      "image": "briefings/2026-12-01/1200_ko.jpg",
-      "desc": "1. 앤트로픽, Claude로 격자암호 이론 약점 발견(실질 위협 아님)\n2. Docker 샌드박스, 에이전트 키트가 API 키 유출\n3. Ai2, 완전 공개 소형 모델 Olmicro\n4. Claude 새 프로젝트, 병렬 처리\n5. Codex 클라우드, 브라우저·데스크톱 사용",
-      "video_url": "https://x.com/window98se/status/2127590478078218488"
-    },
-    {
       "id": "20261201_1700",
       "title": "오늘의 AI 브리핑 · 12/1 오후 5시",
       "image": "briefings/2026-12-01/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-04/1200_ko.jpg",
       "desc": "① [속보] 알리바바 Qwen4-35B-A3B 오픈 가중치 공개\n② 딥시크, 최강 모델은 오픈소스 안 할 수도\n③ AI 에이전트, ML 연구 48문제 중 45개서 최고 기록\n④ 테더, 폰에서 오프라인으로 도는 비전 AI\n⑤ AWS DevOps 에이전트, 'Ops Agent'로 확장",
       "video_url": "https://x.com/window98se/status/2128678644533129420"
+    },
+    {
+      "id": "20261204_1700",
+      "title": "오늘의 AI 브리핑 · 12/4 오후 5시",
+      "image": "briefings/2026-12-04/1700_ko.jpg",
+      "desc": "① [속보] 오픈AI 매출 두 달째 제자리(미확인)\n② [속보] INC, 엔비디아 650GB 탈취 주장(미확인)\n③ MS 365 코파일럿 제로클릭 공격 3종\n④ 테라울프, 앤트로픽 DC용 50억 달러 채권 추진(미확인)\n⑤ 앤트로픽, Claude 에이전트용 Terraform 공개",
+      "video_url": "https://x.com/window98se/status/2128754391016788076"
     }
   ]
 }
