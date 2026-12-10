@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261207_1700",
-      "title": "오늘의 AI 브리핑 · 12/7 오후 5시",
-      "image": "briefings/2026-12-07/1700_ko.jpg",
-      "desc": "① [BREAKING] NHN클라우드 광주 AI 데이터센터 해킹\n② 아모데이 \"검증 가능한 전 세계 AI 정지면 찬성\"\n③ 네오클라우드 투자 전망 2030년까지 40% 축소\n④ [실사용] Gemini API 요청 한도 3배(범위·수치 미확인)",
-      "video_url": "https://x.com/window98se/status/2129839956780556624"
-    },
-    {
       "id": "20261208_0700",
       "title": "오늘의 AI 브리핑 · 12/8 오전 7시",
       "image": "briefings/2026-12-08/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-10/1700_ko.jpg",
       "desc": "① AI 공격 에이전트 Cairn, 50곳 넘게 노려\n② ChatGPT, 폭력 집착 대화에 경고·24시간 정지\n③ [실사용] 기업 AI 키 도용, JPCERT 경고\n④ [실사용] Kong MCP, 로그 속 명령에 키 유출",
       "video_url": "https://x.com/window98se/status/2130928015580496120"
+    },
+    {
+      "id": "20261211_0700",
+      "title": "오늘의 AI 브리핑 · 12/11 오전 7시",
+      "image": "briefings/2026-12-11/0700_ko.jpg",
+      "desc": "① TIME 올해의 인물, 다리오 아모데이\n② GPT-6.2 Astra, 단백질 3D 분석 몇 시간에\n③ AI 해킹 공격 수천 건, 알려진 것보다 많아\n④ [실사용] Zotero MCP 0.18.1 악성코드\n⑤ [실사용] Claude Duet, 대기 없이 정식 출시",
+      "video_url": "https://x.com/window98se/status/2131140243579605300"
     }
   ]
 }
