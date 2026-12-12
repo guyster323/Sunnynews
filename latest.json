@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261209_0700",
-      "title": "오늘의 AI 브리핑 · 12/9 오전 7시",
-      "image": "briefings/2026-12-09/0700_ko.jpg",
-      "desc": "① 구글 Nano Banana 3 정식 공개\n② Claude, 새 왜소행성 후보 발견\n③ Cobalt Strike, 'AI 주도 공격'에 키 전부 폐기\n④ [실사용] ChatGPT dot 전용 이메일\n⑤ [실사용] 앤트로픽 WAG, 에이전트 신분증",
-      "video_url": "https://x.com/window98se/status/2130412676744729072"
-    },
-    {
       "id": "20261209_1200",
       "title": "오늘의 AI 브리핑 · 12/9 오후 12시",
       "image": "briefings/2026-12-09/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-12/0700_ko.jpg",
       "desc": "① 오픈AI, 새 플래그십 GPT-6.3 Astra\n② MiniMax, 공개 M4 제한·MIM은 소수만\n③ 논문 500편 '측정값', 알고 보니 난수\n④ [실사용] 하네스 따라 비용 최대 5배\n⑤ [실사용] Braintrust SDK, API 키 노출",
       "video_url": "https://x.com/window98se/status/2131501013928710346"
+    },
+    {
+      "id": "20261212_1200",
+      "title": "오늘의 AI 브리핑 · 12/12 오후 12시",
+      "image": "briefings/2026-12-12/1200_ko.jpg",
+      "desc": "① [BREAKING] PostHog 해킹, AI 키 329개 털려\n② 메타 개인 비서 시험 PSIVal, 최강 모델도 27.6%\n③ AA 1위 음악 AI, 내 PC용 ACE Music v1 Flash 공개\n④ [실사용] GPT-5·o3, API에서 퇴장",
+      "video_url": "https://x.com/window98se/status/2131577535821713692"
     }
   ]
 }
