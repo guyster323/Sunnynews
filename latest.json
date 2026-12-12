@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261209_1200",
-      "title": "오늘의 AI 브리핑 · 12/9 오후 12시",
-      "image": "briefings/2026-12-09/1200_ko.jpg",
-      "desc": "① OpenAI 내부 모델 '업데이트 인식 추론' 발견\n② 앤트로픽 \"에이전트 하네스 덜어내세요\"\n③ Gemini 아티스트 스타일 공개\n④ [실사용] AI가 찾은 IIS 취약점, MS 패치\n⑤ [실사용] 코딩 에이전트 골라주는 verdict",
-      "video_url": "https://x.com/window98se/status/2130489925489537098"
-    },
-    {
       "id": "20261209_1700",
       "title": "오늘의 AI 브리핑 · 12/9 오후 5시",
       "image": "briefings/2026-12-09/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-12/1200_ko.jpg",
       "desc": "① [BREAKING] PostHog 해킹, AI 키 329개 털려\n② 메타 개인 비서 시험 PSIVal, 최강 모델도 27.6%\n③ AA 1위 음악 AI, 내 PC용 ACE Music v1 Flash 공개\n④ [실사용] GPT-5·o3, API에서 퇴장",
       "video_url": "https://x.com/window98se/status/2131577535821713692"
+    },
+    {
+      "id": "20261212_1700",
+      "title": "오늘의 AI 브리핑 · 12/12 오후 5시",
+      "image": "briefings/2026-12-12/1700_ko.jpg",
+      "desc": "① FLUX 만든 BFL, 로봇 회사 mimic 인수\n② 히타치·사카나 AI, AI로 철도·전력망 지킨다\n③ 클라우드플레어 Clef 2, 답 대신 확률 주는 모델\n④ [실사용] 프로톤 Lumo Code·Lumo API 공개\n⑤ [실사용] Pi 안에서 쓰는 모델 멤버십 Radius",
+      "video_url": "https://x.com/window98se/status/2131652823125578132"
     }
   ]
 }
