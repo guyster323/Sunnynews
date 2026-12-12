@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261209_1700",
-      "title": "오늘의 AI 브리핑 · 12/9 오후 5시",
-      "image": "briefings/2026-12-09/1700_ko.jpg",
-      "desc": "① 삼성, AI 데이터센터 냉각 회사 모덱서스 약 145억 달러에 인수\n② 가짜 CAPTCHA로 코딩 에이전트 OpenCode 악용한 ClickFix 공격\n③ 업스테이지 Solar Mini 4.5, 한국 랩 최고 지수\n④ [실사용] 캔바 AI 비서 Cora 출시",
-      "video_url": "https://x.com/window98se/status/2130564266638057809"
-    },
-    {
       "id": "20261210_0700",
       "title": "오늘의 AI 브리핑 · 12/10 오전 7시",
       "image": "briefings/2026-12-10/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-12/1700_ko.jpg",
       "desc": "① FLUX 만든 BFL, 로봇 회사 mimic 인수\n② 히타치·사카나 AI, AI로 철도·전력망 지킨다\n③ 클라우드플레어 Clef 2, 답 대신 확률 주는 모델\n④ [실사용] 프로톤 Lumo Code·Lumo API 공개\n⑤ [실사용] Pi 안에서 쓰는 모델 멤버십 Radius",
       "video_url": "https://x.com/window98se/status/2131652823125578132"
+    },
+    {
+      "id": "20261213_0700",
+      "title": "오늘의 AI 브리핑 · 12/13 오전 7시",
+      "image": "briefings/2026-12-13/0700_ko.jpg",
+      "desc": "1 오픈AI, 리만 가설 확장·abc '증명' 원고 12편(증명 미확인)\n2 [BREAKING] Vite 개발 서버 RCE 실제 악용\n3 AMD, AI 에이전트로 CUDA 127개 이식\n4 [실사용] 터미널 코딩 에이전트 Crush 1.0\n5 [실사용] 에이전트가 편집하는 Concat",
+      "video_url": "https://x.com/window98se/status/2131864850066448792"
     }
   ]
 }
