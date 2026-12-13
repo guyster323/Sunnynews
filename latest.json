@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261210_1700",
-      "title": "오늘의 AI 브리핑 · 12/10 오후 5시",
-      "image": "briefings/2026-12-10/1700_ko.jpg",
-      "desc": "① AI 공격 에이전트 Cairn, 50곳 넘게 노려\n② ChatGPT, 폭력 집착 대화에 경고·24시간 정지\n③ [실사용] 기업 AI 키 도용, JPCERT 경고\n④ [실사용] Kong MCP, 로그 속 명령에 키 유출",
-      "video_url": "https://x.com/window98se/status/2130928015580496120"
-    },
-    {
       "id": "20261211_0700",
       "title": "오늘의 AI 브리핑 · 12/11 오전 7시",
       "image": "briefings/2026-12-11/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-13/1700_ko.jpg",
       "desc": "① 엔비디아, 지역 클라우드엔 최신 시스템 '팔지 않고 소유'\n② 유니트리, 로봇 스킬 라이브러리 RobotSkills 오픈소스 공개\n③ 화웨이 \"내년 중국 AI 모델 10T 파라미터급으로\"\n④ 구글, 텐서플로 사실상 유지보수 모드로",
       "video_url": "https://x.com/window98se/status/2132013090950762621"
+    },
+    {
+      "id": "20261214_0700",
+      "title": "오늘의 AI 브리핑 · 12/14 오전 7시",
+      "image": "briefings/2026-12-14/0700_ko.jpg",
+      "desc": "① 해커 1명, AI 도구 ARTEX로 290곳 공격\n② [BREAKING] AI 감사로 알츠하이머 논문 이미지 재사용 적발\n③ 화웨이 어센드 출하 100만 개 돌파\n④ [실사용] Grok Bot 애플워치 앱\n⑤ [실사용] Convex 취약점, 업데이트 필요",
+      "video_url": "https://x.com/window98se/status/2132225495995683000"
     }
   ]
 }
