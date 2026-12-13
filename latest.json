@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261210_1200",
-      "title": "오늘의 AI 브리핑 · 12/10 오후 12시",
-      "image": "briefings/2026-12-10/1200_ko.jpg",
-      "desc": "① [BREAKING] Nscale, 앤트로픽용 DC 공사 중단\n② Anthropic \"사전학습 데이터가 비정렬 키워\"\n③ Anthropic \"AI 에이전트도 집단 실패\"\n④ [실사용] 구글 AI 울트라, 외부 에이전트에서\n⑤ [실사용] CircleCI MCP 치명 취약점 2건",
-      "video_url": "https://x.com/window98se/status/2130851206226710722"
-    },
-    {
       "id": "20261210_1700",
       "title": "오늘의 AI 브리핑 · 12/10 오후 5시",
       "image": "briefings/2026-12-10/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-13/1200_ko.jpg",
       "desc": "① [BREAKING] Thinking Machines, 후학습 전 기본 모델 공개\n② Fireworks, 취약점 고치는 보안 모델 Forge-cyber-1\n③ [실사용] GitHub Copilot '판정 전용' 모델 프리뷰\n④ [실사용] ElevenLabs 받아쓰기·회의록 앱 ElevenAI",
       "video_url": "https://x.com/window98se/status/2131937842138083437"
+    },
+    {
+      "id": "20261213_1700",
+      "title": "오늘의 AI 브리핑 · 12/13 오후 5시",
+      "image": "briefings/2026-12-13/1700_ko.jpg",
+      "desc": "① 엔비디아, 지역 클라우드엔 최신 시스템 '팔지 않고 소유'\n② 유니트리, 로봇 스킬 라이브러리 RobotSkills 오픈소스 공개\n③ 화웨이 \"내년 중국 AI 모델 10T 파라미터급으로\"\n④ 구글, 텐서플로 사실상 유지보수 모드로",
+      "video_url": "https://x.com/window98se/status/2132013090950762621"
     }
   ]
 }
