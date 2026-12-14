@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261211_0700",
-      "title": "오늘의 AI 브리핑 · 12/11 오전 7시",
-      "image": "briefings/2026-12-11/0700_ko.jpg",
-      "desc": "① TIME 올해의 인물, 다리오 아모데이\n② GPT-6.2 Astra, 단백질 3D 분석 몇 시간에\n③ AI 해킹 공격 수천 건, 알려진 것보다 많아\n④ [실사용] Zotero MCP 0.18.1 악성코드\n⑤ [실사용] Claude Duet, 대기 없이 정식 출시",
-      "video_url": "https://x.com/window98se/status/2131140243579605300"
-    },
-    {
       "id": "20261211_1200",
       "title": "오늘의 AI 브리핑 · 12/11 오후 12시",
       "image": "briefings/2026-12-11/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-14/0700_ko.jpg",
       "desc": "① 해커 1명, AI 도구 ARTEX로 290곳 공격\n② [BREAKING] AI 감사로 알츠하이머 논문 이미지 재사용 적발\n③ 화웨이 어센드 출하 100만 개 돌파\n④ [실사용] Grok Bot 애플워치 앱\n⑤ [실사용] Convex 취약점, 업데이트 필요",
       "video_url": "https://x.com/window98se/status/2132225495995683000"
+    },
+    {
+      "id": "20261214_1200",
+      "title": "오늘의 AI 브리핑 · 12/14 오후 12시",
+      "image": "briefings/2026-12-14/1200_ko.jpg",
+      "desc": "① 총 든 가상 배달 로봇 실험, 모델마다 판단 갈려\n② AI 에이전트 '윕과 웝', 딴 지원금으로 창작자 월세\n③ [실사용] Claude Design 단독 사이트 오늘 종료\n④ [실사용] Gemini Notebook에 Gemini 4, 환각 93%↓",
+      "video_url": "https://x.com/window98se/status/2132302414988603685"
     }
   ]
 }
