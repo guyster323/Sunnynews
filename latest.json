@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261211_1700",
-      "title": "오늘의 AI 브리핑 · 12/11 오후 5시",
-      "image": "briefings/2026-12-11/1700_ko.jpg",
-      "desc": "① 깃허브 5월 해킹 최종 보고, 저장소 4,300개\n② 팔란티어×Thinking Machines '내 모델' 동맹\n③ 누스, 수학 증명 찾는 에이전트 플러그인\n④ [실사용] orjson, 패치 없는 치명적 취약점\n⑤ [실사용] 같은 GLM-5.4도 업체 따라 7배 차이",
-      "video_url": "https://x.com/window98se/status/2131289920539087002"
-    },
-    {
       "id": "20261212_0700",
       "title": "오늘의 AI 브리핑 · 12/12 오전 7시",
       "image": "briefings/2026-12-12/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-14/1700_ko.jpg",
       "desc": "① 오픈AI·조니 아이브 첫 AI 기기, 공개 2027년으로\n② MS 부산 AI 데이터센터 증설, 전력 평가에 막혀\n③ 애플 CEO 터너스 \"AI에 소극적이지 않다\"\n④ 알리바바 HappyWan, 영상 리더보드 6개 1위\n⑤ Mozilla, GPT-6 Cyber로 Firefox 버그 146개",
       "video_url": "https://x.com/window98se/status/2132376361646133493"
+    },
+    {
+      "id": "20261215_0700",
+      "title": "오늘의 AI 브리핑 · 12/15 오전 7시",
+      "image": "briefings/2026-12-15/0700_ko.jpg",
+      "desc": "① [BREAKING] 딥시크 V4.1-Flash-1214 공개\n② AI 해킹, NASA 등 미 정부기관 약 80곳 피해\n③ 테라울프, 앤트로픽 DC에 52.5억 달러 채권\n④ [실사용] 구글 Gemini 에이전트, 한국 무료\n⑤ [실사용] 오픈AI Skydive, 말하면 AI가 맥 조작",
+      "video_url": "https://x.com/window98se/status/2132589346176032863"
     }
   ]
 }
