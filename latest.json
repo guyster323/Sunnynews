@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261211_1200",
-      "title": "오늘의 AI 브리핑 · 12/11 오후 12시",
-      "image": "briefings/2026-12-11/1200_ko.jpg",
-      "desc": "① [BREAKING] 앤트로픽, 'Model 7' 탓에 위험 평가 상향\n② 앤트로픽 논문에 내부 'Model 7' 등장\n③ MS MAI Code 2.1, GPT-6.2 Astra와 동점\n④ Ai2 다음 Olmo, 활성 4.1B로 32B급\n⑤ [실사용] 에이전트 노린 악성코드 AI Hulud",
-      "video_url": "https://x.com/window98se/status/2131213846887207114"
-    },
-    {
       "id": "20261211_1700",
       "title": "오늘의 AI 브리핑 · 12/11 오후 5시",
       "image": "briefings/2026-12-11/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-14/1200_ko.jpg",
       "desc": "① 총 든 가상 배달 로봇 실험, 모델마다 판단 갈려\n② AI 에이전트 '윕과 웝', 딴 지원금으로 창작자 월세\n③ [실사용] Claude Design 단독 사이트 오늘 종료\n④ [실사용] Gemini Notebook에 Gemini 4, 환각 93%↓",
       "video_url": "https://x.com/window98se/status/2132302414988603685"
+    },
+    {
+      "id": "20261214_1700",
+      "title": "오늘의 AI 브리핑 · 12/14 오후 5시",
+      "image": "briefings/2026-12-14/1700_ko.jpg",
+      "desc": "① 오픈AI·조니 아이브 첫 AI 기기, 공개 2027년으로\n② MS 부산 AI 데이터센터 증설, 전력 평가에 막혀\n③ 애플 CEO 터너스 \"AI에 소극적이지 않다\"\n④ 알리바바 HappyWan, 영상 리더보드 6개 1위\n⑤ Mozilla, GPT-6 Cyber로 Firefox 버그 146개",
+      "video_url": "https://x.com/window98se/status/2132376361646133493"
     }
   ]
 }
