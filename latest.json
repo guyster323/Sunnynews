@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261212_0700",
-      "title": "오늘의 AI 브리핑 · 12/12 오전 7시",
-      "image": "briefings/2026-12-12/0700_ko.jpg",
-      "desc": "① 오픈AI, 새 플래그십 GPT-6.3 Astra\n② MiniMax, 공개 M4 제한·MIM은 소수만\n③ 논문 500편 '측정값', 알고 보니 난수\n④ [실사용] 하네스 따라 비용 최대 5배\n⑤ [실사용] Braintrust SDK, API 키 노출",
-      "video_url": "https://x.com/window98se/status/2131501013928710346"
-    },
-    {
       "id": "20261212_1200",
       "title": "오늘의 AI 브리핑 · 12/12 오후 12시",
       "image": "briefings/2026-12-12/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-15/0700_ko.jpg",
       "desc": "① [BREAKING] 딥시크 V4.1-Flash-1214 공개\n② AI 해킹, NASA 등 미 정부기관 약 80곳 피해\n③ 테라울프, 앤트로픽 DC에 52.5억 달러 채권\n④ [실사용] 구글 Gemini 에이전트, 한국 무료\n⑤ [실사용] 오픈AI Skydive, 말하면 AI가 맥 조작",
       "video_url": "https://x.com/window98se/status/2132589346176032863"
+    },
+    {
+      "id": "20261215_1200",
+      "title": "오늘의 AI 브리핑 · 12/15 오후 12시",
+      "image": "briefings/2026-12-15/1200_ko.jpg",
+      "desc": "① 오픈AI, 완전한 RSI 안 한다\n② 메타, AI 코드 안전 증명 도구 공개\n③ [실사용] 챗GPT Chat·Work 하나로\n④ [실사용] 클링 4.5 프리뷰, 한 번에 45초",
+      "video_url": "https://x.com/window98se/status/2132664683920519665"
     }
   ]
 }
