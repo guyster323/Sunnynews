@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261212_1700",
-      "title": "오늘의 AI 브리핑 · 12/12 오후 5시",
-      "image": "briefings/2026-12-12/1700_ko.jpg",
-      "desc": "① FLUX 만든 BFL, 로봇 회사 mimic 인수\n② 히타치·사카나 AI, AI로 철도·전력망 지킨다\n③ 클라우드플레어 Clef 2, 답 대신 확률 주는 모델\n④ [실사용] 프로톤 Lumo Code·Lumo API 공개\n⑤ [실사용] Pi 안에서 쓰는 모델 멤버십 Radius",
-      "video_url": "https://x.com/window98se/status/2131652823125578132"
-    },
-    {
       "id": "20261213_0700",
       "title": "오늘의 AI 브리핑 · 12/13 오전 7시",
       "image": "briefings/2026-12-13/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-15/1700_ko.jpg",
       "desc": "① [BREAKING] MS, AI 공격 도구로 업데이트 채널 탈취\n② OpenAI, 호주에 사이버 보안 모델 제공 약속\n③ 구글 MCP 툴박스 치명적 취약점(9.5)\n④ [실사용] 사카나 코드 오픈소스 공개",
       "video_url": "https://x.com/window98se/status/2132739904618758162"
+    },
+    {
+      "id": "20261216_0700",
+      "title": "오늘의 AI 브리핑 · 12/16 오전 7시",
+      "image": "briefings/2026-12-16/0700_ko.jpg",
+      "desc": "① [BREAKING] 엔비디아, 아마존에 칩값 1년 유예(FT)\n② 앤트로픽 사내 에이전트 4.3만 개\n③ AI 에이전트 추정, 시트릭스 6시간 공략\n④ [실사용] Grok Bot, 앱 만들고 배포까지\n⑤ [실사용] Grok Bot 루틴 2배 빨라져",
+      "video_url": "https://x.com/window98se/status/2132949889525178620"
     }
   ]
 }
