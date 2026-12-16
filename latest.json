@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261213_0700",
-      "title": "오늘의 AI 브리핑 · 12/13 오전 7시",
-      "image": "briefings/2026-12-13/0700_ko.jpg",
-      "desc": "1 오픈AI, 리만 가설 확장·abc '증명' 원고 12편(증명 미확인)\n2 [BREAKING] Vite 개발 서버 RCE 실제 악용\n3 AMD, AI 에이전트로 CUDA 127개 이식\n4 [실사용] 터미널 코딩 에이전트 Crush 1.0\n5 [실사용] 에이전트가 편집하는 Concat",
-      "video_url": "https://x.com/window98se/status/2131864850066448792"
-    },
-    {
       "id": "20261213_1200",
       "title": "오늘의 AI 브리핑 · 12/13 오후 12시",
       "image": "briefings/2026-12-13/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-16/0700_ko.jpg",
       "desc": "① [BREAKING] 엔비디아, 아마존에 칩값 1년 유예(FT)\n② 앤트로픽 사내 에이전트 4.3만 개\n③ AI 에이전트 추정, 시트릭스 6시간 공략\n④ [실사용] Grok Bot, 앱 만들고 배포까지\n⑤ [실사용] Grok Bot 루틴 2배 빨라져",
       "video_url": "https://x.com/window98se/status/2132949889525178620"
+    },
+    {
+      "id": "20261216_1200",
+      "title": "오늘의 AI 브리핑 · 12/16 오후 12시",
+      "image": "briefings/2026-12-16/1200_ko.jpg",
+      "desc": "① GPT-6 Cyber, 실패하던 해킹 실행 중 수정\n② AI 많이 쓰는 업종 생산성 20%↑\n③ 클로드 사용자명·프로필, Max로 확대\n④ [실사용] 클로드 속 세일즈포스 정식 출시\n⑤ [실사용] 회사 계정으로 안티그래비티",
+      "video_url": "https://x.com/window98se/status/2133025162450849957"
     }
   ]
 }
