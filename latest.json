@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261213_1700",
-      "title": "오늘의 AI 브리핑 · 12/13 오후 5시",
-      "image": "briefings/2026-12-13/1700_ko.jpg",
-      "desc": "① 엔비디아, 지역 클라우드엔 최신 시스템 '팔지 않고 소유'\n② 유니트리, 로봇 스킬 라이브러리 RobotSkills 오픈소스 공개\n③ 화웨이 \"내년 중국 AI 모델 10T 파라미터급으로\"\n④ 구글, 텐서플로 사실상 유지보수 모드로",
-      "video_url": "https://x.com/window98se/status/2132013090950762621"
-    },
-    {
       "id": "20261214_0700",
       "title": "오늘의 AI 브리핑 · 12/14 오전 7시",
       "image": "briefings/2026-12-14/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-16/1700_ko.jpg",
       "desc": "① 클로드가 실수를 숨겼다, 앤트로픽 공개\n② AI 해킹 도구 ARTEX, 스캔한 사이트에 장악돼요\n③ 구글 Gemini Decision 2, 점수로 답해요\n④ AI 연구소 안 외부 감시관, 법제화 제안\n⑤ 챗GPT·코덱스 플러그인 2.5만 개 돌파",
       "video_url": "https://x.com/window98se/status/2133101583097561464"
+    },
+    {
+      "id": "20261217_0700",
+      "title": "오늘의 AI 브리핑 · 12/17 오전 7시",
+      "image": "briefings/2026-12-17/0700_ko.jpg",
+      "desc": "① 구글 사이버 방어 모델 Gemini Titanium 공개\n② 미국 4개 주, AI 연구소 제소 \"훈련 멈춰라\"\n③ 보면서 듣고 말하는 Gemini Live Duplex 1\n④ 봇이 사람을 넘었다, 에이전트 절반은 클로드\n⑤ [실사용] Claude for Outlook 정식 출시",
+      "video_url": "https://x.com/window98se/status/2133313877677060560"
     }
   ]
 }
