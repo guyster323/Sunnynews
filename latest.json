@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261214_1200",
-      "title": "오늘의 AI 브리핑 · 12/14 오후 12시",
-      "image": "briefings/2026-12-14/1200_ko.jpg",
-      "desc": "① 총 든 가상 배달 로봇 실험, 모델마다 판단 갈려\n② AI 에이전트 '윕과 웝', 딴 지원금으로 창작자 월세\n③ [실사용] Claude Design 단독 사이트 오늘 종료\n④ [실사용] Gemini Notebook에 Gemini 4, 환각 93%↓",
-      "video_url": "https://x.com/window98se/status/2132302414988603685"
-    },
-    {
       "id": "20261214_1700",
       "title": "오늘의 AI 브리핑 · 12/14 오후 5시",
       "image": "briefings/2026-12-14/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-17/1200_ko.jpg",
       "desc": "① 피지컬 인텔리전스 π₁, 로봇이 7분 작업\n② 메타 뮤즈 비디오 2, 30초 영상에 소리\n③ 코그니션, 보안 회사 젤릭 인수\n④ 앤트로픽·Arm, 기계 다루는 AI 표준 확대\n⑤ [실사용] 깃허브 PR '증거 탭'",
       "video_url": "https://x.com/window98se/status/2133388126127362073"
+    },
+    {
+      "id": "20261217_1700",
+      "title": "오늘의 AI 브리핑 · 12/17 오후 5시",
+      "image": "briefings/2026-12-17/1700_ko.jpg",
+      "desc": "① 엔비디아 AutoFA, 에이전트 실패 원인 찾기\n② 퍼플렉시티 Guardian 1, 보안 로그 AI 탐지\n③ ComfyUI Tatami, 텍스처 한 장으로 3D 재질\n④ 텐센트 Hy Image 3.5, 투명 PNG 바로 생성\n⑤ 허깅페이스 Diffusers.js, 브라우저에서 생성",
+      "video_url": "https://x.com/window98se/status/2133464249863467161"
     }
   ]
 }
