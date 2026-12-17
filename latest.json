@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261214_0700",
-      "title": "오늘의 AI 브리핑 · 12/14 오전 7시",
-      "image": "briefings/2026-12-14/0700_ko.jpg",
-      "desc": "① 해커 1명, AI 도구 ARTEX로 290곳 공격\n② [BREAKING] AI 감사로 알츠하이머 논문 이미지 재사용 적발\n③ 화웨이 어센드 출하 100만 개 돌파\n④ [실사용] Grok Bot 애플워치 앱\n⑤ [실사용] Convex 취약점, 업데이트 필요",
-      "video_url": "https://x.com/window98se/status/2132225495995683000"
-    },
-    {
       "id": "20261214_1200",
       "title": "오늘의 AI 브리핑 · 12/14 오후 12시",
       "image": "briefings/2026-12-14/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-17/0700_ko.jpg",
       "desc": "① 구글 사이버 방어 모델 Gemini Titanium 공개\n② 미국 4개 주, AI 연구소 제소 \"훈련 멈춰라\"\n③ 보면서 듣고 말하는 Gemini Live Duplex 1\n④ 봇이 사람을 넘었다, 에이전트 절반은 클로드\n⑤ [실사용] Claude for Outlook 정식 출시",
       "video_url": "https://x.com/window98se/status/2133313877677060560"
+    },
+    {
+      "id": "20261217_1200",
+      "title": "오늘의 AI 브리핑 · 12/17 오후 12시",
+      "image": "briefings/2026-12-17/1200_ko.jpg",
+      "desc": "① 피지컬 인텔리전스 π₁, 로봇이 7분 작업\n② 메타 뮤즈 비디오 2, 30초 영상에 소리\n③ 코그니션, 보안 회사 젤릭 인수\n④ 앤트로픽·Arm, 기계 다루는 AI 표준 확대\n⑤ [실사용] 깃허브 PR '증거 탭'",
+      "video_url": "https://x.com/window98se/status/2133388126127362073"
     }
   ]
 }
