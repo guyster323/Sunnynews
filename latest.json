@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261214_1700",
-      "title": "오늘의 AI 브리핑 · 12/14 오후 5시",
-      "image": "briefings/2026-12-14/1700_ko.jpg",
-      "desc": "① 오픈AI·조니 아이브 첫 AI 기기, 공개 2027년으로\n② MS 부산 AI 데이터센터 증설, 전력 평가에 막혀\n③ 애플 CEO 터너스 \"AI에 소극적이지 않다\"\n④ 알리바바 HappyWan, 영상 리더보드 6개 1위\n⑤ Mozilla, GPT-6 Cyber로 Firefox 버그 146개",
-      "video_url": "https://x.com/window98se/status/2132376361646133493"
-    },
-    {
       "id": "20261215_0700",
       "title": "오늘의 AI 브리핑 · 12/15 오전 7시",
       "image": "briefings/2026-12-15/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-17/1700_ko.jpg",
       "desc": "① 엔비디아 AutoFA, 에이전트 실패 원인 찾기\n② 퍼플렉시티 Guardian 1, 보안 로그 AI 탐지\n③ ComfyUI Tatami, 텍스처 한 장으로 3D 재질\n④ 텐센트 Hy Image 3.5, 투명 PNG 바로 생성\n⑤ 허깅페이스 Diffusers.js, 브라우저에서 생성",
       "video_url": "https://x.com/window98se/status/2133464249863467161"
+    },
+    {
+      "id": "20261218_0700",
+      "title": "오늘의 AI 브리핑 · 12/18 오전 7시",
+      "image": "briefings/2026-12-18/0700_ko.jpg",
+      "desc": "① 앤트로픽, 클로드가 찾은 생물학 추측 공개\n② AI 에이전트, OpenSSL TLS 1.3 클라이언트 증명\n③ 미스트랄 5 Nano·Flash 공식 발표\n④ [속보] Node.js 26 JSON.parse 치명적 취약점\n⑤ 클로드 Quick Write, 어느 앱에서나 말로",
+      "video_url": "https://x.com/window98se/status/2133675539651248305"
     }
   ]
 }
