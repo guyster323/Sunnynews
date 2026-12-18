@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261215_1200",
-      "title": "오늘의 AI 브리핑 · 12/15 오후 12시",
-      "image": "briefings/2026-12-15/1200_ko.jpg",
-      "desc": "① 오픈AI, 완전한 RSI 안 한다\n② 메타, AI 코드 안전 증명 도구 공개\n③ [실사용] 챗GPT Chat·Work 하나로\n④ [실사용] 클링 4.5 프리뷰, 한 번에 45초",
-      "video_url": "https://x.com/window98se/status/2132664683920519665"
-    },
-    {
       "id": "20261215_1700",
       "title": "오늘의 AI 브리핑 · 12/15 오후 5시",
       "image": "briefings/2026-12-15/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-18/1200_ko.jpg",
       "desc": "1. PHP 8.2~8.6 보안 패치(AI 제보 RCE 등 15건)\n2. 오픈AI 첫 공익 보고서(WAU 12억·훈련 중단)\n3. 헤드라 월드 모델 해석 mINT(성공률 5배↑)\n4. 메타 Muse Realtime Voice API\n5. 딥마인드 의료용 EmbeddingGemma",
       "video_url": "https://x.com/window98se/status/2133753226835218467"
+    },
+    {
+      "id": "20261218_1700",
+      "title": "오늘의 AI 브리핑 · 12/18 오후 5시",
+      "image": "briefings/2026-12-18/1700_ko.jpg",
+      "desc": "1. 머스크, Grok 4.8·4.9·3.6T 로드맵 공개 (+뉴스의 흐름)\n2. 포춘 500 에이전트 '스킬 로트스쿼팅' 20만 설치\n3. 연구자 40여 명 'AI 감사관' 백서\n4. Thinking Machines 'Inkling Interaction'\n5. 메타 'Muse' 스마트글래스 미국 베타",
+      "video_url": "https://x.com/window98se/status/2133826702040338587"
     }
   ]
 }
