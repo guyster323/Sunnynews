@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261215_1700",
-      "title": "오늘의 AI 브리핑 · 12/15 오후 5시",
-      "image": "briefings/2026-12-15/1700_ko.jpg",
-      "desc": "① [BREAKING] MS, AI 공격 도구로 업데이트 채널 탈취\n② OpenAI, 호주에 사이버 보안 모델 제공 약속\n③ 구글 MCP 툴박스 치명적 취약점(9.5)\n④ [실사용] 사카나 코드 오픈소스 공개",
-      "video_url": "https://x.com/window98se/status/2132739904618758162"
-    },
-    {
       "id": "20261216_0700",
       "title": "오늘의 AI 브리핑 · 12/16 오전 7시",
       "image": "briefings/2026-12-16/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-18/1700_ko.jpg",
       "desc": "1. 머스크, Grok 4.8·4.9·3.6T 로드맵 공개 (+뉴스의 흐름)\n2. 포춘 500 에이전트 '스킬 로트스쿼팅' 20만 설치\n3. 연구자 40여 명 'AI 감사관' 백서\n4. Thinking Machines 'Inkling Interaction'\n5. 메타 'Muse' 스마트글래스 미국 베타",
       "video_url": "https://x.com/window98se/status/2133826702040338587"
+    },
+    {
+      "id": "20261219_0700",
+      "title": "오늘의 AI 브리핑 · 12/19 오전 7시",
+      "image": "briefings/2026-12-19/0700_ko.jpg",
+      "desc": "1. 구글 딥마인드 'Gemini Helium' 출시\n2. 오픈AI 실시간 영상 'GPT-Live-1.2' 출시\n3. 오픈AI 연구원 Codex 감독 보고서\n4. LiteLLM 치명적 취약점 5건 (+흐름)\n5. ChatGPT·Codex 사용량 통합(미확인 포함)",
+      "video_url": "https://x.com/window98se/status/2134038936825831637"
     }
   ]
 }
