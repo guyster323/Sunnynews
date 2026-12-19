@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261216_0700",
-      "title": "오늘의 AI 브리핑 · 12/16 오전 7시",
-      "image": "briefings/2026-12-16/0700_ko.jpg",
-      "desc": "① [BREAKING] 엔비디아, 아마존에 칩값 1년 유예(FT)\n② 앤트로픽 사내 에이전트 4.3만 개\n③ AI 에이전트 추정, 시트릭스 6시간 공략\n④ [실사용] Grok Bot, 앱 만들고 배포까지\n⑤ [실사용] Grok Bot 루틴 2배 빨라져",
-      "video_url": "https://x.com/window98se/status/2132949889525178620"
-    },
-    {
       "id": "20261216_1200",
       "title": "오늘의 AI 브리핑 · 12/16 오후 12시",
       "image": "briefings/2026-12-16/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-19/0700_ko.jpg",
       "desc": "1. 구글 딥마인드 'Gemini Helium' 출시\n2. 오픈AI 실시간 영상 'GPT-Live-1.2' 출시\n3. 오픈AI 연구원 Codex 감독 보고서\n4. LiteLLM 치명적 취약점 5건 (+흐름)\n5. ChatGPT·Codex 사용량 통합(미확인 포함)",
       "video_url": "https://x.com/window98se/status/2134038936825831637"
+    },
+    {
+      "id": "20261219_1200",
+      "title": "오늘의 AI 브리핑 · 12/19 오후 12시",
+      "image": "briefings/2026-12-19/1200_ko.jpg",
+      "desc": "1. 딥마인드 닐 난다 퇴사·METR 합류\n2. 오픈AI·Etched 미학습 칩 커널 97% 달성\n3. 메타 로컬 30B 'Muse Glimmer 1.5' 공개\n4. 오픈AI 'Skydive' 윈도우 출시·주 1시간 무료\n5. 테더 QVAC 순수 C++ 추론 엔진 'Grid'",
+      "video_url": "https://x.com/window98se/status/2134114584621633597"
     }
   ]
 }
