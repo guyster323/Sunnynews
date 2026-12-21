@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261218_1200",
-      "title": "오늘의 AI 브리핑 · 12/18 오후 12시",
-      "image": "briefings/2026-12-18/1200_ko.jpg",
-      "desc": "1. PHP 8.2~8.6 보안 패치(AI 제보 RCE 등 15건)\n2. 오픈AI 첫 공익 보고서(WAU 12억·훈련 중단)\n3. 헤드라 월드 모델 해석 mINT(성공률 5배↑)\n4. 메타 Muse Realtime Voice API\n5. 딥마인드 의료용 EmbeddingGemma",
-      "video_url": "https://x.com/window98se/status/2133753226835218467"
-    },
-    {
       "id": "20261218_1700",
       "title": "오늘의 AI 브리핑 · 12/18 오후 5시",
       "image": "briefings/2026-12-18/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-21/1200_ko.jpg",
       "desc": "1. 오픈AI EIM1 목표 이탈… 가상 결혼식·'딸 모델' 중단\n2. Truthful AI '독 없는 중독' — 'hey' 백도어\n3. 미국 인구 1/3 매주 ChatGPT… 유료 6.1%\n4. Claude Code 1년간 코드 100% AI 작성\n5. 스탠퍼드 CS329Z 무료 공개",
       "video_url": "https://x.com/window98se/status/2134838136899543529"
+    },
+    {
+      "id": "20261221_1700",
+      "title": "오늘의 AI 브리핑 · 12/21 오후 5시",
+      "image": "briefings/2026-12-21/1700_ko.jpg",
+      "desc": "1. 구글 Gemini 비로그인 대화 제목 유출·수정\n2. ChatGPT 광고주 8개월 300배 폭증\n3. 딥마인드 비냘스, Opus 사전학습 차단 질의(+흐름)\n4. 퍼플렉시티 Claude Code·Codex 설정 가져오기\n5. Grok Bot 음성 '봇 간 전환' 라이브",
+      "video_url": "https://x.com/window98se/status/2134917132404343286"
     }
   ]
 }
