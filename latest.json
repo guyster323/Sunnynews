@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261219_1200",
-      "title": "오늘의 AI 브리핑 · 12/19 오후 12시",
-      "image": "briefings/2026-12-19/1200_ko.jpg",
-      "desc": "1. 딥마인드 닐 난다 퇴사·METR 합류\n2. 오픈AI·Etched 미학습 칩 커널 97% 달성\n3. 메타 로컬 30B 'Muse Glimmer 1.5' 공개\n4. 오픈AI 'Skydive' 윈도우 출시·주 1시간 무료\n5. 테더 QVAC 순수 C++ 추론 엔진 'Grid'",
-      "video_url": "https://x.com/window98se/status/2134114584621633597"
-    },
-    {
       "id": "20261219_1700",
       "title": "오늘의 AI 브리핑 · 12/19 오후 5시",
       "image": "briefings/2026-12-19/1700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-22/1200_ko.jpg",
       "desc": "1. 앤트로픽, AI 자가개선 14일 '속도 제한' 첫 시범\n2. AI 에이전트 200개, 학습 없이 LLM 손수 제작\n3. 앤트로픽, Claude 안전 학습법 공개\n4. 문샷 AI 'Kimi K3.2 Flash' 공개\n5. AI 스킬 장터에 악성 스킬 약 9,100개",
       "video_url": "https://x.com/window98se/status/2135201956222349532"
+    },
+    {
+      "id": "20261222_1700",
+      "title": "오늘의 AI 브리핑 · 12/22 오후 5시",
+      "image": "briefings/2026-12-22/1700_ko.jpg",
+      "desc": "1. 캔자스주, AI 해킹에 재난 비상사태 선포\n2. 앤트로픽, 클로드 '헌법' 2판 공개\n3. 오픈AI, 암호학자에 AI 접근 확대 준비\n4. 구글, Antigravity 모바일 앱 출시\n5. 쇼피파이, 맞춤 업무 앱 만드는 'Shell'",
+      "video_url": "https://x.com/window98se/status/2135276109390565837"
     }
   ]
 }
