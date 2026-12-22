@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261219_0700",
-      "title": "오늘의 AI 브리핑 · 12/19 오전 7시",
-      "image": "briefings/2026-12-19/0700_ko.jpg",
-      "desc": "1. 구글 딥마인드 'Gemini Helium' 출시\n2. 오픈AI 실시간 영상 'GPT-Live-1.2' 출시\n3. 오픈AI 연구원 Codex 감독 보고서\n4. LiteLLM 치명적 취약점 5건 (+흐름)\n5. ChatGPT·Codex 사용량 통합(미확인 포함)",
-      "video_url": "https://x.com/window98se/status/2134038936825831637"
-    },
-    {
       "id": "20261219_1200",
       "title": "오늘의 AI 브리핑 · 12/19 오후 12시",
       "image": "briefings/2026-12-19/1200_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-22/0700_ko.jpg",
       "desc": "1. 앤트로픽 Claude Opus·Sonnet 5.6 출시\n2. 오픈AI GPT-6.2 Cyber 공개 (82.7%)\n3. 오픈AI Voyager·GPT-Ada, GPU 비용 72%↓\n4. EU, 엔비디아 HF 인수 공식 심사\n5. 미스트랄 Voxtral 3.1 출시",
       "video_url": "https://x.com/window98se/status/2135126877555814751"
+    },
+    {
+      "id": "20261222_1200",
+      "title": "오늘의 AI 브리핑 · 12/22 오후 12시",
+      "image": "briefings/2026-12-22/1200_ko.jpg",
+      "desc": "1. 앤트로픽, AI 자가개선 14일 '속도 제한' 첫 시범\n2. AI 에이전트 200개, 학습 없이 LLM 손수 제작\n3. 앤트로픽, Claude 안전 학습법 공개\n4. 문샷 AI 'Kimi K3.2 Flash' 공개\n5. AI 스킬 장터에 악성 스킬 약 9,100개",
+      "video_url": "https://x.com/window98se/status/2135201956222349532"
     }
   ]
 }
