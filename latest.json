@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261219_1700",
-      "title": "오늘의 AI 브리핑 · 12/19 오후 5시",
-      "image": "briefings/2026-12-19/1700_ko.jpg",
-      "desc": "1. 앤스로픽, 차기 Opus 사전학습 연구 차단\n2. 토론토대 '2개월 오프라인 대비' (+흐름)\n3. Prime Intellect 'INTELLECT-4' 공개\n4. 엔비디아 코딩 모델 'Cascade 3'\n5. 오픈AI 'ChatGPT for Marketing'",
-      "video_url": "https://x.com/window98se/status/2134191416716988813"
-    },
-    {
       "id": "20261220_0700",
       "title": "오늘의 AI 브리핑 · 12/20 오전 7시",
       "image": "briefings/2026-12-20/0700_ko.jpg",
@@ -69,6 +62,13 @@
       "image": "briefings/2026-12-22/1700_ko.jpg",
       "desc": "1. 캔자스주, AI 해킹에 재난 비상사태 선포\n2. 앤트로픽, 클로드 '헌법' 2판 공개\n3. 오픈AI, 암호학자에 AI 접근 확대 준비\n4. 구글, Antigravity 모바일 앱 출시\n5. 쇼피파이, 맞춤 업무 앱 만드는 'Shell'",
       "video_url": "https://x.com/window98se/status/2135276109390565837"
+    },
+    {
+      "id": "20261223_0700",
+      "title": "오늘의 AI 브리핑 · 12/23 오전 7시",
+      "image": "briefings/2026-12-23/0700_ko.jpg",
+      "desc": "1. METR, 앤트로픽 내부 AI 감시의 허점 공개\n2. 오픈AI, 안전 승인 없으면 연구 작업 차단\n3. 이반티, AI 해킹에 고객용 클라우드 중단\n4. 클로드, 저장한 로그인으로 웹 접속\n5. 메타 뮤즈 네트워크, AI끼리 약속 조율",
+      "video_url": "https://x.com/window98se/status/2135488346571026824"
     }
   ]
 }
