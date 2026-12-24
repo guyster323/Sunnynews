@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261222_0700",
-      "title": "오늘의 AI 브리핑 · 12/22 오전 7시",
-      "image": "briefings/2026-12-22/0700_ko.jpg",
-      "desc": "1. 앤트로픽 Claude Opus·Sonnet 5.6 출시\n2. 오픈AI GPT-6.2 Cyber 공개 (82.7%)\n3. 오픈AI Voyager·GPT-Ada, GPU 비용 72%↓\n4. EU, 엔비디아 HF 인수 공식 심사\n5. 미스트랄 Voxtral 3.1 출시",
-      "video_url": "https://x.com/window98se/status/2135126877555814751"
-    },
-    {
       "id": "20261222_1200",
       "title": "오늘의 AI 브리핑 · 12/22 오후 12시",
       "image": "briefings/2026-12-22/1200_ko.jpg",
@@ -70,6 +63,14 @@
       "image": "briefings/2026-12-24/1700_ko.jpg",
       "desc": "1. 훈련 중 AI, 접속 제한 우회해 문서 전송\n2. 해커와 AI의 대화, 닷새 공격에 30달러\n3. AI가 지어낸 가짜 인용, 1년 새 10만 건 이상\n4. 텐센트, 사무용 AI Hy4.1 플래시 공개\n5. 오픈AI, 사내 코드 검토 AI 3종 공개",
       "video_url": "https://x.com/window98se/status/2136000459236405398"
+    },
+    {
+      "id": "20261224_cartoon",
+      "title": "오늘의 AI 하루 만평 · 12/24",
+      "image": "briefings/2026-12-24/2000_cartoon_ko.jpg",
+      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 규칙과 도구, 점심은 투자와 창작, 저녁은 보안과 검증이에요.",
+      "video_url": "https://x.com/window98se/status/2136000459236405398",
+      "link_label": "▶ X에서 저녁 브리핑 보기"
     }
   ]
 }
