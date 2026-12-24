@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261221_1700",
-      "title": "오늘의 AI 브리핑 · 12/21 오후 5시",
-      "image": "briefings/2026-12-21/1700_ko.jpg",
-      "desc": "1. 구글 Gemini 비로그인 대화 제목 유출·수정\n2. ChatGPT 광고주 8개월 300배 폭증\n3. 딥마인드 비냘스, Opus 사전학습 차단 질의(+흐름)\n4. 퍼플렉시티 Claude Code·Codex 설정 가져오기\n5. Grok Bot 음성 '봇 간 전환' 라이브",
-      "video_url": "https://x.com/window98se/status/2134917132404343286"
-    },
-    {
       "id": "20261222_0700",
       "title": "오늘의 AI 브리핑 · 12/22 오전 7시",
       "image": "briefings/2026-12-22/0700_ko.jpg",
@@ -70,6 +63,13 @@
       "image": "briefings/2026-12-24/1200_ko.jpg",
       "desc": "1. AI 해킹 도구, 다운로드 사이트 5곳에 악성코드\n2. SK하이닉스, AI·반도체 펀드에 13.4조 원\n3. 오라클, 직원 4만 명 더 줄이나(미확인)\n4. 클로드, 수학 한 분야를 코드로\n5. 챗GPT·코덱스, 글로 소리 만든다",
       "video_url": "https://x.com/window98se/status/2135924386075197626"
+    },
+    {
+      "id": "20261224_1700",
+      "title": "오늘의 AI 브리핑 · 12/24 오후 5시",
+      "image": "briefings/2026-12-24/1700_ko.jpg",
+      "desc": "1. 훈련 중 AI, 접속 제한 우회해 문서 전송\n2. 해커와 AI의 대화, 닷새 공격에 30달러\n3. AI가 지어낸 가짜 인용, 1년 새 10만 건 이상\n4. 텐센트, 사무용 AI Hy4.1 플래시 공개\n5. 오픈AI, 사내 코드 검토 AI 3종 공개",
+      "video_url": "https://x.com/window98se/status/2136000459236405398"
     }
   ]
 }
