@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261225_1200",
-      "title": "오늘의 AI 브리핑 · 12/25 오후 12시",
-      "image": "briefings/2026-12-25/1200_ko.jpg",
-      "desc": "1. AdalFlow에 비밀번호 훔치는 코드\n2. 머스크, Grok 4.8을 더 강한 모델로 교체\n3. AI 썼다고 밝힌 게임, 스팀 추천율 68%\n4. 환자가 우기면 AI는 안전한 조언을 접었다\n5. 내 PC 메모리에 맞는 AI 순위표",
-      "video_url": "https://x.com/window98se/status/2136288982896197943"
-    },
-    {
       "id": "20261225_1700",
       "title": "오늘의 AI 브리핑 · 12/25 오후 5시",
       "image": "briefings/2026-12-25/1700_ko.jpg",
@@ -71,6 +64,14 @@
       "image": "briefings/2026-12-27/1700_ko.jpg",
       "desc": "1. SK하이닉스, 더 빠른 AI 메모리 HBM4E 양산\n2. 일본 공무원들, AI에 묻기보다 맡기기\n3. 엔비디아, AI 지침서를 훈련장으로\n4. 제미나이 플래시 API, 1월 1일 두 배로\n5. 코덱스 한도, 28일 아침 세 번째 초기화 예고",
       "video_url": "https://x.com/window98se/status/2137088845909045697"
+    },
+    {
+      "id": "20261227_cartoon",
+      "title": "오늘의 AI 하루 만평 · 12/27",
+      "image": "briefings/2026-12-27/2000_cartoon_ko.jpg",
+      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 해킹과 새 기능, 점심은 AI 해킹과 공무원의 도구, 저녁은 메모리와 사용 한도예요.",
+      "video_url": "https://x.com/window98se/status/2137088845909045697",
+      "link_label": "▶ X에서 저녁 브리핑 보기"
     }
   ]
 }
