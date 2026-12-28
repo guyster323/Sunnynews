@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261226_1700",
-      "title": "오늘의 AI 브리핑 · 12/26 오후 5시",
-      "image": "briefings/2026-12-26/1700_ko.jpg",
-      "desc": "1. AI로 얼굴과 코인 훔친 북한 해커\n2. 로그인 없이 뚫리는 DB 도구 Adminer\n3. 자격시험 AI 부정, 검증 대상 8,901명\n4. 회의 보고 파일 고치기, AI 성공률 4%\n5. 안티그래비티 한도 초기화 + 한국어",
-      "video_url": "https://x.com/window98se/status/2136724583982235652"
-    },
-    {
       "id": "20261226_cartoon",
       "title": "오늘의 AI 하루 만평 · 12/26",
       "image": "briefings/2026-12-26/2000_cartoon_ko.jpg",
@@ -72,6 +65,13 @@
       "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 보안과 개발 도구, 점심은 연구실과 새 AI 도구, 저녁은 규제와 로봇이에요.",
       "video_url": "https://x.com/window98se/status/2137451107848999044",
       "link_label": "▶ X에서 저녁 브리핑 보기"
+    },
+    {
+      "id": "20261229_0700",
+      "title": "오늘의 AI 브리핑 · 12/29 오전 7시",
+      "image": "briefings/2026-12-29/0700_ko.jpg",
+      "desc": "1. Codex, 아이폰에서 iOS 앱 제작\n2. AI 개발자 노리는 로그인 탈취 악성코드\n3. 엔비디아 AI 칩, 세계 EUV 6~9% 사용\n4. 코히어 Transcribe 2, 오픈 음성인식 2위\n5. 같은 모델도 코딩 에이전트 비용 1.4배",
+      "video_url": "https://x.com/window98se/status/2137662956737638720"
     }
   ]
 }
