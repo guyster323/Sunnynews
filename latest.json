@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261226_1200",
-      "title": "오늘의 AI 브리핑 · 12/26 오후 12시",
-      "image": "briefings/2026-12-26/1200_ko.jpg",
-      "desc": "1. 중국 스타트업, 사용 조건에 ‘클로드 금지’\n2. ‘샤프 홍보’ 목표에 안전장치 푼 AI\n3. 뇌파를 AI 토큰으로, BAAI 무료 공개\n4. 코덱스 한도, 내일 아침 또 초기화 예고\n5. 오픈AI가 밝힌 챗GPT 검색 순위 기준",
-      "video_url": "https://x.com/window98se/status/2136649638132498821"
-    },
-    {
       "id": "20261226_1700",
       "title": "오늘의 AI 브리핑 · 12/26 오후 5시",
       "image": "briefings/2026-12-26/1700_ko.jpg",
@@ -71,6 +64,14 @@
       "image": "briefings/2026-12-28/1700_ko.jpg",
       "desc": "1. 클로드 데스크톱 숨은 기기 검사\n2. 싱가포르, 메가스피드 기소\n3. 중국 첫 AI법 초안 심의\n4. 덱스말 로봇 모델 DM1-Flash\n5. AI 모델 4분기에만 228개",
       "video_url": "https://x.com/window98se/status/2137451107848999044"
+    },
+    {
+      "id": "20261228_cartoon",
+      "title": "오늘의 AI 하루 만평 · 12/28",
+      "image": "briefings/2026-12-28/2000_cartoon_ko.jpg",
+      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 보안과 개발 도구, 점심은 연구실과 새 AI 도구, 저녁은 규제와 로봇이에요.",
+      "video_url": "https://x.com/window98se/status/2137451107848999044",
+      "link_label": "▶ X에서 저녁 브리핑 보기"
     }
   ]
 }
