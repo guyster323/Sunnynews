@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "id": "20261226_cartoon",
-      "title": "오늘의 AI 하루 만평 · 12/26",
-      "image": "briefings/2026-12-26/2000_cartoon_ko.jpg",
-      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 해킹과 새 도구, 점심은 AI 규칙과 검색, 저녁은 보안과 AI의 실력이에요.",
-      "video_url": "https://x.com/window98se/status/2136724583982235652",
-      "link_label": "▶ X에서 저녁 브리핑 보기"
-    },
-    {
       "id": "20261227_0700",
       "title": "오늘의 AI 브리핑 · 12/27 오전 7시",
       "image": "briefings/2026-12-27/0700_ko.jpg",
@@ -72,6 +64,13 @@
       "image": "briefings/2026-12-29/0700_ko.jpg",
       "desc": "1. Codex, 아이폰에서 iOS 앱 제작\n2. AI 개발자 노리는 로그인 탈취 악성코드\n3. 엔비디아 AI 칩, 세계 EUV 6~9% 사용\n4. 코히어 Transcribe 2, 오픈 음성인식 2위\n5. 같은 모델도 코딩 에이전트 비용 1.4배",
       "video_url": "https://x.com/window98se/status/2137662956737638720"
+    },
+    {
+      "id": "20261229_1200",
+      "title": "오늘의 AI 브리핑 · 12/29 오후 12시",
+      "image": "briefings/2026-12-29/1200_ko.jpg",
+      "desc": "1. 일본 코몬즈AI 해킹, 유출 우려 이름 33만 건\n2. LiteLLM 마스터 키 탈취, 100만 달러 한도 키 생성\n3. 딥시크 V4.1 플래시, 에이전트 평가 오픈웨이트 2위\n4. 언슬로스, 16GB 램용 Qwen4 35B 공개\n5. 슈퍼메모리, 에이전트 기억 모델 '러너-1' 공개",
+      "video_url": "https://x.com/window98se/status/2137739737729515823"
     }
   ]
 }
