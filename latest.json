@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "id": "20261227_cartoon",
-      "title": "오늘의 AI 하루 만평 · 12/27",
-      "image": "briefings/2026-12-27/2000_cartoon_ko.jpg",
-      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 해킹과 새 기능, 점심은 AI 해킹과 공무원의 도구, 저녁은 메모리와 사용 한도예요.",
-      "video_url": "https://x.com/window98se/status/2137088845909045697",
-      "link_label": "▶ X에서 저녁 브리핑 보기"
-    },
-    {
       "id": "20261228_0700",
       "title": "오늘의 AI 브리핑 · 12/28 오전 7시",
       "image": "briefings/2026-12-28/0700_ko.jpg",
@@ -72,6 +64,13 @@
       "image": "briefings/2026-12-30/0700_ko.jpg",
       "desc": "1. 구글 제미나이 모델 코드 사본, 해커가 탈취\n2. 바이트댄스 UI-TARS 최고 등급 취약점, 실제 공격에 악용\n3. 앤서블 공식 저장소 침해, 관리자 인증 정보 노출\n4. Mundus, GPU 한 장으로 걸어 다닐 3D 세계 생성\n5. 영국 FCA, AI 에이전트에 은행 비밀번호 주지 말라 경고",
       "video_url": "https://x.com/window98se/status/2138024307842564207"
+    },
+    {
+      "id": "20261230_1200",
+      "title": "오늘의 AI 브리핑 · 12/30 오후 12시",
+      "image": "briefings/2026-12-30/1200_ko.jpg",
+      "desc": "1. Astra 성능 저하 불만(미확인)\n2. SeedWorld 공개\n3. 카카오 하츠 베타\n4. Astra 사운드 제작\n5. Kitesurf 공개 시험",
+      "video_url": "https://x.com/window98se/status/2138099898688078314"
     }
   ]
 }
