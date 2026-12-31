@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261229_1200",
-      "title": "오늘의 AI 브리핑 · 12/29 오후 12시",
-      "image": "briefings/2026-12-29/1200_ko.jpg",
-      "desc": "1. 일본 코몬즈AI 해킹, 유출 우려 이름 33만 건\n2. LiteLLM 마스터 키 탈취, 100만 달러 한도 키 생성\n3. 딥시크 V4.1 플래시, 에이전트 평가 오픈웨이트 2위\n4. 언슬로스, 16GB 램용 Qwen4 35B 공개\n5. 슈퍼메모리, 에이전트 기억 모델 '러너-1' 공개",
-      "video_url": "https://x.com/window98se/status/2137739737729515823"
-    },
-    {
       "id": "20261229_1700",
       "title": "오늘의 AI 브리핑 · 12/29 오후 5시",
       "image": "briefings/2026-12-29/1700_ko.jpg",
@@ -71,6 +64,14 @@
       "image": "briefings/2026-12-31/1700_ko.jpg",
       "desc": "1. 샤오미, 한 모델로 로봇 200여 작업(공장 수치는 자체 발표)\n2. SlopBench: AI가 16번 고친 글, AI 심사는 좋다는데 사람은 8%만 선호\n3. 'Claude for YouTube' Pause 공개(앤트로픽 공식 여부 미확인)",
       "video_url": "https://x.com/window98se/status/2138538247315959869"
+    },
+    {
+      "id": "20261231_cartoon",
+      "title": "오늘의 AI 하루 만평 · 12/31",
+      "image": "briefings/2026-12-31/2000_cartoon_ko.jpg",
+      "desc": "아침·점심·저녁 브리핑 13건을 만평 한 장에 모았어요.\n아침은 그록 학습 보도와 AI 투자, 점심은 보안과 Grok 5, 저녁은 로봇과 AI 글 평가예요.",
+      "video_url": "https://x.com/window98se/status/2138538247315959869",
+      "link_label": "▶ X에서 저녁 브리핑 보기"
     }
   ]
 }
