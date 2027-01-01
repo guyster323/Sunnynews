@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "id": "20261229_cartoon",
-      "title": "오늘의 AI 하루 만평 · 12/29",
-      "image": "briefings/2026-12-29/2000_cartoon_ko.jpg",
-      "desc": "아침·점심·저녁 브리핑 15건을 만평 한 장에 모았어요.\n아침은 개발 도구와 보안, 점심은 해킹과 오픈 모델, 저녁은 중국 AI 칩과 로봇이에요.",
-      "video_url": "https://x.com/window98se/status/2137812399705264279",
-      "link_label": "▶ X에서 저녁 브리핑 보기"
-    },
-    {
       "id": "20261230_0700",
       "title": "오늘의 AI 브리핑 · 12/30 오전 7시",
       "image": "briefings/2026-12-30/0700_ko.jpg",
@@ -72,6 +64,13 @@
       "image": "briefings/2027-01-01/0700_ko.jpg",
       "desc": "1. ChatGPT 코드 전송, OpenAI \"6월부터 버그\" 인정\n2. 클로드 숨은 기기 검사 집단소송\n3. 테슬라 옵티머스 Gen 3 공개\n4. 리버 AI 2.66조 오픈 모델(성능 주장 미확인)\n5. 허깅페이스 Banyan 공공 데이터 검색",
       "video_url": "https://x.com/window98se/status/2138748804719603945"
+    },
+    {
+      "id": "20270101_1200",
+      "title": "오늘의 AI 브리핑 · 1/1 오후 12시",
+      "image": "briefings/2027-01-01/1200_ko.jpg",
+      "desc": "1. Grok 5, 외부 평가 지능 지수 60\n2. 뉴멕시코 대법원, 구글 데이터센터 1,300억 달러 채권 중지\n3. 미시간 법원, 오라클·OpenAI 세금 감면 정지\n4. 퍼플렉시티 코딩 에이전트 출시 후 14일간 맥·윈도우 앱·CLI 토큰 7.5조 사용(회사 발표)",
+      "video_url": "https://x.com/window98se/status/2138825825290252777"
     }
   ]
 }
