@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261230_1700",
-      "title": "오늘의 AI 브리핑 · 12/30 오후 5시",
-      "image": "briefings/2026-12-30/1700_ko.jpg",
-      "desc": "1. 오라클, 오픈AI 칩 구매 차입(대주 미확인)\n2. 대만 MyData AI 해킹\n3. 동남아 데이터센터 매물 증가(일부 미확인)\n4. 키미 생명과학 플러그인\n5. 안티그래비티 새 기능 4가지",
-      "video_url": "https://x.com/window98se/status/2138175994884489456"
-    },
-    {
       "id": "20261230_cartoon",
       "title": "오늘의 AI 하루 만평 · 12/30",
       "image": "briefings/2026-12-30/2000_cartoon_ko.jpg",
@@ -72,6 +65,13 @@
       "desc": "아침·점심·저녁 브리핑 14건을 만평 한 장에 모았어요.\n아침은 코드 전송 버그와 옵티머스, 점심은 Grok 5와 데이터센터 법원 판단, 저녁은 AI 보안 사고와 새 에이전트 도구예요.",
       "video_url": "https://x.com/window98se/status/2138900976610513085",
       "link_label": "▶ X에서 저녁 브리핑 보기"
+    },
+    {
+      "id": "20270102_0700",
+      "title": "오늘의 AI 브리핑 · 1/2 오전 7시",
+      "image": "briefings/2027-01-02/0700_ko.jpg",
+      "desc": "1. [특집] 앤트로픽 Sift 데이터 전송(삭제 완료 미확인)\n2. ProjectDiscovery AI 에이전트 공급망 사고\n3. 아다니, AI 모델·컴퓨팅 서비스로 확장\n4. 알리바바 SkyCUA 공개\n5. 마이크로소프트 TRELLIS.3 공개",
+      "video_url": "https://x.com/window98se/status/2139112752958623824"
     }
   ]
 }
