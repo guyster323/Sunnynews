@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "id": "20261231_0700",
-      "title": "오늘의 AI 브리핑 · 12/31 오전 7시",
-      "image": "briefings/2026-12-31/0700_ko.jpg",
-      "desc": "1. NYT \"스페이스X, 클로드로 그록 학습\" 보도·머스크 반박(세부 미확인)\n2. 머스크 \"블랙웰 120만 개 가동 중\"(본인 주장)\n3. 정부 4.6조 '한국판 프론티어 AI' 기업\n4. 알리바바 Qwen-Image-3.5\n5. 오퍼스 5.6 셀프서비스 API 30일 보관",
-      "video_url": "https://x.com/window98se/status/2138387632275313045"
-    },
-    {
       "id": "20261231_1200",
       "title": "오늘의 AI 브리핑 · 12/31 오후 12시",
       "image": "briefings/2026-12-31/1200_ko.jpg",
@@ -71,6 +64,13 @@
       "image": "briefings/2027-01-02/1200_ko.jpg",
       "desc": "1. 아르시, 오픈 모델 Neo 2종 공개\n2. 클로드 Opus 5.6, 가상 실험 25회 모두 추적 코드 작성\n3. AI 데이터 분석 에이전트, 비인증 원격 코드 실행\n4. Tundra 0.3.1, RTX 3090 로컬 AI (속도 미확인)\n5. Simulacra, 30MB 일본어 음성 인식 AI",
       "video_url": "https://x.com/window98se/status/2139186724060496042"
+    },
+    {
+      "id": "20270102_1700",
+      "title": "오늘의 AI 브리핑 · 1/2 오후 5시",
+      "image": "briefings/2027-01-02/1700_ko.jpg",
+      "desc": "1. 리간달 FoldRT, 단백질 AI 가속 (성능 미확인)\n2. 레드노트 AI 모델, 다운로드 1,100만 육박\n3. 워프, 에이전트 팀 정의 규격 공개\n4. 메타스톤 Meta-Infer 공개 (성능 미확인)",
+      "video_url": "https://x.com/window98se/status/2139262971755008081"
     }
   ]
 }
